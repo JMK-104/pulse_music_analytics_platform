@@ -1,0 +1,251 @@
+podcast_id,podcast_title,publisher_name,category,language,country,is_active,created_at,updated_at
+654ef774-16b3-4aec-a5b5-5d35d3c7ac54,The Daily Innovation,Lighthouse Network,Society & Culture,Italian,Bangladesh,True,2021-06-10 15:26:16,2022-04-17 12:33:53
+c0acac7b-5275-4c16-b0e0-5dfc4195655b,The The Unknown,Silverline Broadcasting,True Crime,Korean,Kenya,False,2024-02-16 14:58:50,2024-12-05 03:10:28
+d4b92d3c-e0b5-4dc1-bdf6-47ccd613994c,Inside Travel,Open Door Studios,Science,Japanese,Switzerland,True,2021-03-27 08:01:33,2024-09-26 02:03:35
+8994b1e7-b397-45c9-89ec-00c2c1ce5553,The History of History,Northstar Entertainment,Music,Japanese,Ghana,False,2017-12-11 11:56:27,2020-07-14 22:09:12
+923d739a-1178-4125-bae0-5e797713e3cf,The Science of Politics,Open Door Collective,,Japanese,Spain,True,2024-03-25 22:15:03,2024-06-24 00:53:17
+00812937-164f-46a6-a59e-a4361e5eef9c,Stories From Innovation,Pulse Productions,Education,Swahili,South Africa,True,2022-01-06 21:31:52,2024-07-08 15:27:18
+3ad0be55-b95e-44bb-946e-5b6672cd0cd5,Beyond Business,Brightside Broadcasting,Technology,Swahili,Chile,True,2018-09-29 18:02:27,2019-10-01 12:31:24
+69498ae7-5854-4328-82dd-44833422054b,The Success,Cedar Entertainment,Business,Swahili,Scotland,True,2021-05-24 18:41:43,2022-04-29 14:34:47
+d6a509d6-39a2-4987-9bcd-d602a1c297a6,The Technology,Open Door Network,Comedy,English,Argentina,True,2016-03-20 18:32:02,2023-07-02 02:38:24
+e730a810-ed65-4c6a-9497-52f48c52b319,Exploring Tomorrow,Cedar Broadcasting,Music,Hindi,Bangladesh,False,2022-08-06 23:49:15,2023-08-16 07:50:19
+e44701c1-134c-4d87-bda0-a4334bc4a489,Voices of Health,Vertex Media,Education,French,Pakistan,True,2015-05-01 17:55:19,2016-01-29 12:09:40
+b2c6294e-30d0-41d1-9d80-51569af7407d,The Art of Adventure,Pulse Audio,Sports,Japanese,Switzerland,True,2020-06-13 14:33:46,2022-08-08 09:33:12
+552208d6-f4fe-4b1f-8314-3f3b7ee789d2,Life Health,Silverline Studios,Health,Swahili,Scotland,True,2025-04-13 23:04:48,2025-09-30 10:13:22
+1a6500a3-c2eb-46fb-a7c1-5def12464353,Modern Innovation,Studio Media,Science,French,Colombia,True,2022-06-12 14:25:24,2023-07-28 21:29:06
+a5f9358c-88e9-42ab-a745-0f602577b22e,The World of Music,Lighthouse Media,Science,Japanese,Pakistan,True,2019-12-05 10:43:56,2021-06-14 22:38:17
+8a5043d5-9bcc-4a5f-be61-2da4b5b55a34,The Art of Stories,Silverline Studios,Science,Italian,South Africa,True,2017-09-27 14:22:51,2025-04-01 16:25:32
+e9d6e322-dc83-4ae2-ac03-b9ddf6bae74c,Life History,Studio Network,Arts,,England,False,2025-03-27 07:42:03,2025-10-15 12:20:18
+6701974c-9db7-44c9-880a-27531ed92092,The Future of Ideas,Frontier Entertainment,Technology,Spanish,Sweden,False,2019-02-16 10:29:09,2023-08-28 18:13:13
+07b290b7-9a80-4649-9cb0-8cd7f2257d5b,Life Politics,Cedar Audio,Business,Korean,Italy,True,2022-04-18 23:44:43,2023-02-21 22:10:17
+77070731-bcf8-4bd6-96a4-f8b24f5ddb78,Behind Health,Studio Studios,Arts,English,New Zealand,True,2025-06-25 11:03:57,2025-09-27 16:03:13
+c7f7ded4-873c-4290-9076-d095cfcf8b29,Across Technology,Lighthouse Productions,Comedy,French,Ghana,True,2017-06-19 12:49:25,2021-03-02 19:24:04
+07de6441-7f8d-4b8f-93a6-3bb0260fb4f7,Modern Politics,Evergreen Media,Sports,Japanese,Scotland,True,2019-01-11 05:29:47,2020-07-02 11:25:44
+fdd6ec33-cbf8-4ef2-8b95-e406b33907a9,Conversations Health,Summit Studios,Education,Japanese,Northern Ireland,True,2021-12-29 15:37:34,2022-05-19 02:07:49
+33ea7de8-692a-4447-a4bb-7128df999333,Exploring Media,Echo Broadcasting,Business,Hindi,Uganda,True,2024-01-27 23:14:34,2025-07-15 22:33:55
+f32256fc-21c7-4dcc-906a-b05badc03409,Inside Society,Evergreen Network,Business,Italian,Scotland,True,2019-11-23 09:57:06,2022-09-28 22:54:24
+2c186ad4-cbe4-4f47-b787-89e81c9816e6,Beyond Creativity,Vertex Network,Arts,Japanese,South Korea,True,2021-05-23 04:59:43,2025-09-14 00:11:35
+d389a501-226e-4e93-8ed1-56435fe6eba8,Behind Tomorrow,Pulse Media,News,Spanish,Argentina,True,2025-01-15 23:35:12,2025-06-01 00:02:15
+493302cd-fa44-41ea-bcf5-2c91c6fcd76e,The Daily Technology,Bluebird Productions,Business,English,China,True,2017-12-15 18:18:41,2021-02-09 22:17:12
+5fd01025-9ca8-40e7-852d-964af2984db3,Modern Health,Open Door Media,Science,Swahili,China,True,2022-10-12 23:12:02,2025-08-10 02:51:47
+49ff052d-bba1-4cb9-bf27-9062e71d98fe,Notes on Success,Cedar Broadcasting,Sports,Korean,Wales,True,2020-02-24 07:24:15,2024-01-30 15:21:41
+2715ea4e-f70a-4b10-b894-0f7e89d7ffc7,Conversations Business,Independent Publishing,Sports,Korean,Uganda,True,2018-04-08 05:23:22,2022-02-02 08:56:48
+88a6e159-31b9-41d1-96da-407a5fa9ef02,The Art of Creativity,Pulse Entertainment,Sports,Portuguese,Brazil,True,2015-10-03 16:53:38,2019-07-11 16:25:10
+a5fdb164-1c1f-4d6a-a0bf-57a0682e7422,Behind Society,Bluebird Network,Sports,French,Scotland,False,2022-01-16 15:45:32,2023-06-23 12:50:00
+e6341397-6de5-4fcc-8c09-d4db0ab667d3,The Future of The Unknown,Open Door Publishing,Business,French,New Zealand,True,2020-11-10 16:08:56,2022-02-10 04:55:45
+dc1691d9-1862-46ea-aee9-5aeacd049c91,The History of Stories,Redwood Productions,Education,Italian,Bangladesh,True,2015-09-08 12:40:06,2021-05-16 04:18:11
+f1291cb9-c8f9-4d8a-bc10-c36753cbd663,The World of Success,Brightside Studios,Sports,Italian,Canada,True,2017-02-17 04:46:47,2020-06-09 16:01:22
+7a65da59-0a77-4aa4-9f67-71e0ad4d5e2f,The Innovation,Northstar Entertainment,Sports,German,China,True,2022-04-19 07:18:22,2024-01-18 10:08:01
+fa464882-9dc8-4602-95c4-5b694568a0d9,Around Science,Lighthouse Audio,Health,Swahili,South Africa,True,2023-08-19 14:45:02,2024-01-01 09:46:07
+8da104ff-99cd-4839-af78-594f5c033219,Stories From The Unknown,Lighthouse Works,Sports,Italian,Japan,True,2016-04-24 21:55:25,2016-06-30 23:28:51
+193a7777-c912-4fda-8e22-9dbe21cfd99f,The History of Science,Signal Media,Sports,Swahili,India,True,2020-05-16 11:15:10,2021-01-31 16:21:35
+5860d244-27ae-45de-9e35-28cdcc48c57c,The Future of Technology,Vertex Broadcasting,Arts,Italian,Republic of Ireland,True,2023-04-07 00:35:30,2024-02-08 13:10:47
+635935fa-66dc-40e7-a5b5-6a054e6038ed,Around Culture,Summit Studios,Science,Italian,Australia,True,2016-08-16 18:25:48,2020-07-23 06:54:37
+e355a06f-367c-4079-b9f1-99d7f7370466,Voices of Society,Brightside Collective,True Crime,German,,True,2017-09-25 17:40:08,2024-08-14 04:39:28
+1dc1b6e4-6d3e-460a-bd4e-0c63608ddd95,Notes on Science,Signal Productions,Technology,Korean,Belgium,True,2023-03-30 23:41:03,2024-03-22 13:48:19
+32adc7e4-ad8f-4808-bf3c-4bdbf3bafd1c,Conversations Health,Bluebird Studios,Arts,Korean,Austria,True,2016-09-04 03:51:20,2023-03-28 20:26:07
+09abdffc-a9bc-4617-b635-7e59deeb5320,Modern Stories,Atlas Studios,Society & Culture,Italian,Nigeria,True,2015-09-24 10:49:18,2024-02-19 00:45:41
+a7a2141f-955d-41f4-97b8-bf546a0bd8e5,The History of Media,Open Door Productions,Business,Spanish,Nigeria,True,2018-09-23 03:44:56,2025-02-13 01:29:27
+2eed12bf-f496-46bb-90ed-656a3f1a4ffc,Modern Health,Open Door Publishing,Health,German,Sri Lanka,False,2015-10-24 14:39:37,2021-07-30 01:34:20
+0e1ac149-086f-46ea-a246-639999d70b1d,Notes on Business,Lighthouse Studios,True Crime,Hindi,Colombia,True,2024-12-09 10:05:56,2025-01-13 22:17:05
+38f430e3-db8a-44a1-ae4b-26ffe56e9217,Modern Success,Brightside Works,Sports,Hindi,,True,2019-03-25 23:57:53,2019-04-10 01:04:48
+ac2ec685-183f-41d5-855b-66866a5a315e,Inside Tomorrow,Frontier Audio,Science,German,Sweden,True,2025-05-22 19:43:16,2025-08-18 06:23:34
+4a783b7e-0abe-4495-a3f8-621bce76da70,Inside Culture,Independent Works,Health,English,Australia,False,2022-02-03 19:43:05,2022-08-13 20:13:52
+0b4c66c0-4531-4c59-a9e5-13e0c16dba85,The History of The Unknown,Studio Media,Education,Japanese,,True,2020-02-26 18:02:23,2025-01-23 01:16:45
+b630d1ef-eda0-4655-bd83-c5ed7047ce90,The Science of Ideas,Silverline Broadcasting,Comedy,Korean,Mexico,True,2025-07-26 02:29:41,2025-09-09 03:36:06
+06a0cdb3-9930-4f42-beb3-6b1a1f86cba5,The Daily Creativity,Silverline Studios,Education,German,China,True,2018-01-24 07:49:56,2022-01-31 12:58:46
+c6dc286e-21c7-4539-ad1f-50c2899eeb68,Around History,Golden Broadcasting,Music,Swahili,Argentina,True,2025-10-09 19:06:50,2025-12-28 22:24:04
+bdb640b9-ec2e-46c4-b088-36d6e88d22cb,The Art of Ideas,Echo Broadcasting,Business,French,England,True,2023-10-29 22:18:55,2024-06-13 04:14:18
+31e923c5-eb16-4706-9385-ed5c373505c5,Notes on Tomorrow,Frontier Studios,Society & Culture,Japanese,Brazil,True,2024-04-13 23:38:33,2024-06-04 18:30:30
+91319b67-cb2c-4f11-89c3-d02a641c7ab4,The Future of Science,Golden Media,News,Italian,Ghana,True,2017-01-08 21:19:42,2022-03-20 04:06:31
+0b8dd51a-7e96-4706-9bc9-b7cd724c946b,Behind Creativity,Silverline Studios,Sports,Korean,Colombia,True,2017-08-14 02:19:29,2018-06-27 11:09:45
+fd637a22-8b87-4eb9-b8aa-ee0540bdaffa,Inside Science,Horizon Media,News,French,,False,2018-09-28 21:30:14,2024-02-22 20:00:52
+6ae69e5b-8fbc-49d1-b3ee-c2ac3861988c,Beyond Politics,Lighthouse Collective,Comedy,Japanese,India,True,2020-02-18 16:24:30,2024-06-07 23:23:11
+7daa80c0-ce39-4e32-97a5-9e077898ab4f,The History of Creativity,Lighthouse Entertainment,Arts,Korean,Sweden,True,2025-12-28 16:43:55,2025-12-29 15:02:17
+75fec557-189e-4832-b1da-6fc406d007fe,Stories From Media,Independent Studios,Comedy,German,Portugal,True,2020-10-05 02:19:23,2023-07-31 21:01:47
+84368c0c-3c6b-4502-aceb-c99da6b67b35,Understanding History,Horizon Productions,Sports,Portuguese,Sri Lanka,True,2016-04-28 20:22:33,2019-11-13 06:25:18
+2edcda44-cf48-4f46-9cff-c4b944691f39,The History of Tomorrow,Bluebird Works,Arts,Italian,France,True,2021-08-03 14:37:44,2025-08-19 00:37:57
+7cb7f824-13c9-4183-af56-30e6a2763374,The History of Culture,Open Door Audio,Comedy,Portuguese,Chile,True,2022-06-07 04:48:40,2023-08-29 05:42:22
+86eaaa88-6236-4600-8515-dfe73b5f77f3,Conversations Science,Frontier Audio,Technology,Italian,Argentina,True,2016-02-03 00:01:39,2019-08-21 10:06:13
+e3568c56-a1c4-4bfb-8d73-1dbf8d5e1e85,Beyond The Unknown,Frontier Entertainment,Science,Italian,Italy,True,2016-03-24 01:55:46,2023-06-16 23:52:08
+f4cbfc55-5225-4720-81cb-5aa70fd76f1a,The World of The Unknown,Lighthouse Collective,Technology,French,United States,False,2024-12-15 19:41:09,2025-04-01 08:21:58
+c95d7846-f1c6-471b-92f0-4c7dddb81e4d,Life Stories,Atlas Publishing,True Crime,Korean,United States,True,2023-04-27 20:13:17,2023-11-08 03:53:40
+9e6d4471-2216-4a7e-ad4a-5511d46b4e8f,The Daily Culture,Cedar Productions,Music,English,China,True,2021-04-09 04:39:58,2023-12-28 12:29:37
+f9e84efd-ef2a-4ea7-a867-a03da4277272,Stories From Creativity,Summit Publishing,Music,Japanese,Switzerland,True,2022-11-08 16:03:13,2024-11-21 11:54:41
+f3645062-5093-4528-961f-60e4d0d05a2e,Inside Success,Evergreen Audio,Health,Italian,Sri Lanka,True,2023-07-14 11:46:02,2024-09-18 08:57:00
+7a54ad5d-3d62-4475-a9f1-47e314602fce,Stories From Technology,Studio Media,Society & Culture,French,Colombia,True,2023-04-01 16:48:36,2024-05-20 23:13:30
+379239cb-5881-460f-aada-297e7b22d972,Around Adventure,Evergreen Productions,News,French,Argentina,True,2025-02-01 11:16:36,2025-08-11 18:12:33
+22cec535-9ad3-4db8-bbe9-3a102162b9f6,Conversations Leadership,Lighthouse Studios,True Crime,Swahili,India,True,2024-09-25 09:33:04,2024-11-18 12:58:34
+f9ae2314-a0df-47bc-9047-e4477e1aba64,The History of History,Horizon Studios,Health,French,Switzerland,True,2018-11-23 06:13:02,2024-02-05 21:25:30
+4869f2b6-8eeb-4435-8081-36dbc76dd297,Conversations Technology,Atlas Works,Sports,Italian,Kenya,True,2023-02-11 08:42:54,2023-10-30 11:26:06
+623af18c-a0b9-47d5-b16c-205a70c057ad,Behind Creativity,Cedar Network,Sports,Korean,Italy,True,2025-04-06 02:39:01,2025-09-13 09:58:05
+7dafc9ef-fdf4-487d-aaab-2557c4ea3aae,The World of Media,Summit Collective,Education,German,Argentina,True,2017-01-24 04:16:50,2021-06-12 22:29:12
+af68d15c-5a0d-476d-a2f4-3186c06a606a,Notes on Technology,Lighthouse Network,News,Korean,Argentina,True,2019-09-07 17:25:05,2023-10-15 13:27:57
+61bdfc86-49bc-4a42-9ddf-b8b70453706c,Conversations Success,Open Door Collective,Society & Culture,French,Switzerland,True,2015-10-05 23:48:52,2023-06-27 18:15:31
+08192cbe-381a-4997-98cd-3c0714cecba4,Understanding Innovation,Pulse Studios,Sports,Italian,United States,True,2016-06-08 03:40:49,2020-09-01 14:45:41
+81468651-3e19-44b4-af22-785993889b7a,The Daily Ideas,Northstar Network,Arts,Hindi,Germany,True,2018-11-02 23:54:04,2024-02-18 20:42:29
+b85cda98-775c-4ab6-a0f9-26f28b261c72,The Science of Society,Bluebird Works,Arts,Korean,Argentina,True,2020-10-10 15:55:05,2025-01-04 16:37:16
+99ff251d-06a2-4d00-aa9e-1f9b5a55bad1,Behind Leadership,Bluebird Collective,Education,Italian,Germany,True,2015-05-24 00:50:27,2021-08-13 03:26:32
+dc74f66e-3eb9-4e89-b108-8323c1689f46,Notes on Ideas,Redwood Studios,Music,English,South Korea,True,2017-05-01 13:56:46,2019-06-23 15:52:28
+a56e58ed-fd23-4bcc-a5cf-18756ac2c548,Conversations Business,Northstar Media,,Japanese,South Africa,True,2024-02-03 20:27:48,2024-07-24 00:46:15
+1c0881c6-f7bf-43b5-a391-614a6b58186e,Across Leadership,Pulse Media,Technology,English,South Korea,True,2017-06-01 10:34:19,2024-05-04 12:47:18
+01a658a0-41d9-438b-95e3-07cf71010e4a,Exploring Adventure,Brightside Productions,True Crime,Italian,Brazil,True,2023-12-18 15:56:09,2025-03-29 09:36:30
+13e4e126-9260-451e-9fc1-eb693941469c,The Culture,Frontier Productions,Education,Japanese,England,True,2021-10-20 15:54:34,2025-10-24 17:15:16
+10f49e09-35d5-40ec-ba8d-c5808f1c447c,Exploring Tomorrow,Summit Works,,Japanese,Sri Lanka,True,2018-08-04 06:54:06,2025-01-07 13:40:02
+3f657e9d-3a70-47d3-a852-cfc7a17a1ec5,The Future of Music,Cedar Audio,True Crime,English,Portugal,True,2021-12-13 23:31:36,2024-05-24 15:26:38
+981dbf15-a8b6-4a6c-8796-e0c3c8334892,Voices of Health,Lighthouse Collective,Society & Culture,Japanese,India,True,2024-11-05 19:39:24,2025-03-12 00:54:59
+ef2a5808-8270-439c-998e-d1ae214dc0c2,Exploring Society,Horizon Collective,Arts,English,,True,2022-03-09 12:28:52,2023-06-23 18:42:00
+1dc280db-93fa-4fb3-9d96-10061061691d,The Science of Society,Studio Studios,Sports,Swahili,China,True,2020-12-14 21:57:55,2021-02-17 13:34:44
+0f12c213-fb7b-4e4c-b40f-7a26794202d5,Voices of Innovation,Studio Audio,True Crime,English,Scotland,True,2017-12-19 20:19:47,2023-06-16 06:23:44
+98e605b6-bf69-46f3-b3bf-feb26a800cc9,The Stories,Atlas Entertainment,Education,Japanese,Colombia,True,2020-10-02 19:07:21,2024-03-24 23:36:41
+83d9b56d-db70-497d-af04-a3af3b70db98,Exploring Leadership,Signal Entertainment,Society & Culture,English,,True,2017-06-23 01:13:28,2020-06-14 12:25:44
+592a30d2-5dd2-46d1-aa53-eb05dd6da646,Voices of Culture,Lighthouse Collective,Society & Culture,Spanish,Colombia,True,2025-02-11 03:32:20,2025-02-16 17:22:58
+be6d363c-4f72-42d4-8817-bab835ebd2fb,The World of Creativity,Pulse Audio,Society & Culture,Hindi,Austria,True,2017-10-05 19:26:58,2019-11-17 21:23:43
+2c5f7f06-8296-4004-8cb8-420e8ad82d50,The World of Society,Northstar Collective,True Crime,English,South Africa,True,2022-10-13 11:52:31,2025-06-01 19:44:04
+367f44d5-c60a-4682-a518-ce9c66c838bb,Conversations History,Frontier Broadcasting,Comedy,Hindi,Germany,True,2018-05-19 13:30:33,2025-01-31 14:18:41
+defedac3-cddf-47f7-90d6-9cdcd6c9dc5b,Modern Business,Golden Entertainment,News,Japanese,Kenya,True,2016-02-14 22:18:52,2019-02-24 11:04:41
+35130eb2-b989-4599-82a9-885606f7456f,The Daily Stories,Cedar Publishing,Education,Korean,Scotland,True,2015-03-04 17:52:23,2017-02-19 12:46:17
+c34e155b-2ae1-4129-b727-837570e45fe0,Across Health,Brightside Studios,Education,Hindi,South Africa,False,2021-11-05 22:22:34,2024-12-03 05:22:45
+c97a1685-d531-4c60-8dfe-acd4d0781ccb,Notes on History,Atlas Broadcasting,News,Hindi,Norway,True,2022-06-09 11:41:42,2023-10-19 09:50:58
+1279b785-2fe4-4976-9320-841b823e2881,Understanding The Unknown,Bluebird Broadcasting,Science,French,Netherlands,True,2025-12-19 20:42:12,2025-12-30 08:07:04
+e2055f97-7e50-475d-a7cc-10326b19dc9c,Notes on Creativity,Open Door Entertainment,Science,German,Canada,True,2015-09-20 08:34:53,2021-06-14 12:55:20
+283fda03-a6d1-48d7-a5b8-b3aa83c4ac0f,Understanding Stories,Northstar Network,Education,,Sri Lanka,True,2020-02-05 23:26:16,2021-06-09 07:48:20
+f02d61b8-7725-48d2-b401-d7b7e1f017c2,Notes on Innovation,Lighthouse Collective,Business,English,Mexico,True,2025-08-03 09:36:38,2025-12-09 15:34:39
+39fdcc16-4652-49a7-81f6-f0d1ef336ed7,Understanding Health,Northstar Works,Sports,German,Ghana,False,2024-12-08 18:16:44,2025-08-09 04:18:54
+d014d052-4e4c-471e-afdd-e62fd574ed2b,The Art of Leadership,Northstar Broadcasting,Comedy,Hindi,England,True,2020-04-30 15:30:36,2023-08-01 14:01:50
+2bf1ca39-365c-4d03-83ef-d8e2036684ae,Across Ideas,Vertex Broadcasting,Business,Hindi,Germany,True,2022-06-28 23:36:53,2025-10-05 20:36:01
+729ee15e-6752-482d-aeb0-a82e13289487,The History of Science,Brightside Broadcasting,Arts,English,Canada,True,2019-09-05 09:48:38,2021-07-31 05:00:12
+fe1013f5-b6bf-4fa7-8567-b059d4c21325,The Art of Travel,Studio Broadcasting,Society & Culture,Korean,United States,True,2024-09-14 00:00:16,2025-09-15 19:46:26
+64a1f701-a3b6-445c-8faa-71784b8e8718,Inside Politics,Bluebird Collective,Business,,South Korea,True,2020-03-23 18:19:30,2023-03-26 14:51:09
+d978619a-126b-4ed8-9e8d-6b9daf959d93,Exploring The Unknown,Echo Works,Science,Korean,Chile,True,2017-06-28 16:58:03,2024-09-12 05:14:49
+15cff84d-0791-4db1-9e45-c8ed4050ee7f,The Daily Science,Pulse Audio,Education,Japanese,India,True,2019-02-25 11:03:23,2023-01-28 11:04:33
+1403daa2-c679-4d90-b50c-e1dbb732e997,Modern Tomorrow,Pulse Network,Health,Portuguese,Switzerland,True,2019-04-23 11:43:31,2020-04-02 22:46:50
+b733fdb0-93d5-4bcf-94ae-e535520157cf,Beyond Health,Lighthouse Entertainment,Society & Culture,Hindi,Netherlands,True,2019-03-01 05:18:26,2021-05-19 06:29:23
+917880f5-046a-4bf6-a4e5-118664c5339d,Around Technology,Vertex Audio,True Crime,Spanish,Colombia,True,2025-02-10 12:42:38,2025-11-12 04:44:04
+50f22c0f-66be-49e1-af5a-4e5b9cf0f781,The Art of Tomorrow,Brightside Works,Arts,English,Chile,True,2021-06-02 00:04:24,2021-09-08 03:37:16
+258f347a-431d-4616-8e15-041d3d7aaf8a,Voices of Music,Lighthouse Broadcasting,News,Japanese,,True,2017-12-16 23:42:18,2023-02-14 07:43:07
+974072f1-ce99-491a-b9f4-b99b8b85c2f5,Understanding The Unknown,Brightside Audio,Technology,Italian,Kenya,True,2023-04-08 09:07:56,2025-08-20 03:47:05
+71386aa0-535e-4091-93fb-c9928bf6d608,The World of Science,Evergreen Audio,Technology,Italian,Colombia,True,2022-12-14 23:17:58,2024-08-27 21:35:09
+27c60c7b-7405-499a-a349-2003b3339221,The World of Leadership,Vertex Publishing,Science,Swahili,Mexico,False,2025-09-05 20:20:20,2025-12-27 07:07:48
+406dec91-ab47-470a-844a-60818e9e5e3d,The Daily Health,Signal Studios,Comedy,German,Austria,True,2019-04-10 06:14:53,2025-03-01 05:39:19
+aac1414c-c1a3-4ea5-9a37-5eb1beb9c48e,The Future of Innovation,Northstar Collective,Health,German,Brazil,True,2023-07-29 04:48:16,2024-01-07 08:28:04
+434b7798-96db-468a-80ff-1288d5169282,The Daily Business,Horizon Broadcasting,Business,Japanese,Uganda,True,2016-02-19 08:24:21,2020-07-27 03:39:49
+7c4f0fba-cd3f-455e-b110-cf735be802a1,The Science of Politics,Atlas Publishing,Education,Hindi,Italy,True,2021-03-10 00:47:00,2025-11-21 10:41:49
+eefcb537-0995-4a14-a538-128280dadebe,The World of Creativity,Northstar Media,Society & Culture,Spanish,Belgium,True,2020-10-21 23:10:22,2025-07-10 10:36:55
+e59a3ab0-a31e-4dfd-9051-0ce42ee69b6c,Inside History,Summit Broadcasting,Science,Korean,Argentina,True,2019-06-19 00:02:33,2020-12-16 05:29:38
+0665b970-7d43-4f0f-942c-94ddd4cb151d,The Leadership,Frontier Studios,,French,South Korea,False,2021-07-13 22:13:26,2022-11-28 10:19:15
+adb169d9-60a7-46b4-a88a-92f495d4a5bd,The Future of History,Atlas Media,Society & Culture,Swahili,Spain,True,2018-12-07 17:20:01,2022-08-16 00:31:54
+f6b114f0-75a1-4e74-8c48-1c781c60bb42,The History of Culture,Echo Media,,Swahili,Germany,True,2025-01-04 03:38:04,2025-10-29 02:09:04
+e9c58cd1-221b-43da-8d0f-711137104af6,Around Politics,Bluebird Works,Science,Swahili,England,True,2025-07-03 17:45:52,2025-10-23 12:18:10
+738e47a7-ef93-4d84-95a1-fe96f1806fd6,The History of Travel,Golden Network,Society & Culture,Korean,Germany,False,2024-03-28 07:39:25,2025-11-09 14:41:31
+72d22464-e44a-4221-ba81-ab426298ed8c,Conversations Tomorrow,Golden Publishing,Education,Portuguese,Japan,True,2018-10-17 19:18:31,2019-07-20 07:09:32
+4de205ff-6677-4ec5-b7dc-59579f147b9d,The Daily The Unknown,Horizon Audio,Education,French,Sri Lanka,False,2015-02-12 15:18:17,2018-10-13 09:11:30
+d3b39b44-48f7-4535-b25b-4bcebeb6d11d,Beyond Creativity,Silverline Media,Sports,Japanese,France,True,2024-05-18 13:06:09,2025-07-10 06:00:49
+6711760c-0408-4cd3-a908-4b86f5ff8a94,The Future of Success,Independent Entertainment,Education,Japanese,Canada,True,2018-05-20 02:19:17,2019-06-16 17:55:20
+3baf65b1-7e9d-48ac-aae1-fc28b78dd026,Modern The Unknown,Brightside Broadcasting,Music,Swahili,Argentina,True,2020-02-09 04:55:34,2020-10-05 16:35:54
+8e9baafd-427f-4e2a-891b-275c726d8e52,Inside Business,Golden Network,Health,Hindi,Japan,True,2019-08-22 16:58:21,2022-11-13 09:51:55
+6c2ed327-057a-43a5-879b-8dafb3adee15,Beyond Business,Lighthouse Works,Business,German,Australia,True,2023-06-19 23:02:46,2023-07-22 14:50:45
+742b10c3-c570-41de-a648-e6daeedeb030,Beyond Culture,Brightside Entertainment,News,Italian,Belgium,True,2022-11-10 12:26:18,2023-05-13 23:56:02
+e50ad468-3fd3-4b27-865e-586668ed134a,The Science of Success,Cedar Works,News,Japanese,Japan,True,2025-05-20 01:10:52,2025-10-05 02:03:27
+73cda7b1-cc47-47c7-bfdc-12e3e54b8988,The World of Technology,Cedar Network,Arts,Italian,,True,2018-11-19 04:57:34,2020-10-24 05:51:10
+99b39e1f-bdbe-484d-8c38-5eec8b9d6b8b,Understanding Media,Evergreen Publishing,Sports,Italian,Italy,True,2021-04-19 04:00:21,2024-02-18 09:21:59
+f2659aac-8089-46ea-8c53-ed6f7e7d93cb,Modern Creativity,Silverline Works,Music,Portuguese,England,True,2017-05-22 23:34:50,2022-11-02 10:28:44
+479bb67c-99c0-4d2e-9c42-9331aa9b5774,Notes on Ideas,Horizon Productions,Society & Culture,Hindi,Portugal,True,2015-09-24 05:02:57,2018-03-15 04:46:57
+e22c8ee8-a145-49b9-bd71-ce5eed1c41a6,The Art of Politics,Independent Studios,Music,Italian,Colombia,True,2019-06-09 17:53:08,2022-04-20 04:21:30
+cdd12527-8dcc-495d-a84e-4237daaa8de9,The Art of Travel,Horizon Entertainment,Education,French,,True,2024-03-04 10:46:05,2024-07-23 17:19:53
+edcacbf2-4fe2-4f52-8406-e805fbb97a1b,Beyond Stories,Redwood Publishing,Comedy,Portuguese,Sweden,True,2024-04-20 11:29:13,2024-06-15 12:06:35
+9b81c7fc-f2d1-4651-97e0-7fde5fdfb2b4,Voices of Tomorrow,Brightside Media,Comedy,Portuguese,Belgium,True,2017-09-04 19:08:04,2024-09-22 10:03:19
+4176898b-5fba-466e-a8c6-db47e9c6f769,Modern History,Bluebird Entertainment,News,Italian,China,True,2020-03-22 08:10:06,2025-03-06 02:09:33
+5a982965-749a-4c7b-8937-b5f8adbc1028,Around Media,Summit Works,Music,German,Ghana,True,2025-06-22 18:25:42,2025-07-10 13:47:34
+fbaeed88-5841-4a42-abc1-0d754326f2da,The Society,Cedar Broadcasting,News,Portuguese,Pakistan,True,2016-01-04 14:29:53,2021-12-28 02:27:02
+418e3c96-0aac-4ec8-ba29-c90641f3763c,The Future of History,Cedar Publishing,Education,German,Mexico,True,2018-10-27 04:40:44,2019-12-26 23:33:40
+3cb893e8-74c4-4481-b711-477c73ecfe31,Notes on Leadership,Independent Productions,Arts,English,Colombia,True,2022-02-09 00:52:20,2024-07-24 06:13:20
+8cd32b4e-9da4-464a-8c7b-b37ea6204cbd,Conversations Health,Echo Studios,Technology,French,Austria,True,2023-05-18 03:59:17,2024-01-21 16:37:50
+43022c02-c104-42ae-9a2f-9c68c7e278c8,Behind Culture,Atlas Publishing,Education,Italian,Portugal,True,2015-02-08 02:03:23,2024-02-10 21:55:39
+cf810c76-4a24-4c72-8c2b-f6294b146166,Behind Politics,Frontier Collective,Society & Culture,English,Italy,True,2025-05-02 07:20:17,2025-11-25 13:11:56
+3d259690-eb79-4054-91f9-22fd86b5c2f4,The Art of The Unknown,Signal Publishing,Society & Culture,German,Nigeria,True,2017-07-27 22:51:04,2019-11-29 16:32:12
+6c65255c-f5a6-429b-82b8-2f188540f04e,Beyond History,Cedar Audio,Business,German,England,True,2024-12-30 08:17:53,2025-12-17 01:14:21
+8f2aec15-d178-46e8-a529-89b057163041,Behind Technology,Echo Studios,Society & Culture,Portuguese,India,True,2020-10-15 12:18:47,2022-03-27 01:43:17
+774d9e92-3e6c-43cf-983a-730f77bdf8fb,The Art of Business,Studio Media,Education,Korean,Mexico,True,2018-05-20 18:14:31,2018-12-16 04:06:03
+2957f82b-d7bc-4c2d-ba84-1295b84c06f5,Across Tomorrow,Studio Broadcasting,News,French,,True,2021-03-10 05:33:51,2024-07-25 22:30:13
+fca64ca5-2174-4397-a671-6a8af4400218,Around Stories,Frontier Collective,Health,Portuguese,Argentina,True,2016-06-14 08:15:17,2017-11-21 13:58:53
+e93f33b7-163c-4d89-b11f-df4c066f7872,Voices of Ideas,Horizon Network,Music,Spanish,Uganda,True,2024-03-06 08:26:55,2024-08-07 22:16:01
+7c0178eb-135d-48e8-9118-f569c5997683,Around Technology,Signal Collective,Comedy,English,Germany,True,2018-09-18 04:45:46,2024-08-07 19:05:08
+c59d3f43-c9da-4e71-8423-affb094e2d4b,Inside Creativity,Cedar Entertainment,Education,,Sweden,True,2024-03-18 23:46:11,2024-09-29 20:36:56
+4afab8a6-3a7a-4025-a1d5-490ef2e78b90,Around Travel,Lighthouse Broadcasting,Science,Swahili,Scotland,True,2024-07-30 01:27:17,2025-01-08 14:43:25
+ab3c843b-3b25-4be3-94bf-ffda1ff458ef,Around Culture,Atlas Audio,Science,English,Italy,True,2023-01-07 16:11:34,2025-10-19 13:28:27
+f8440777-2503-4d85-95a4-36a20fe5706e,The Art of Tomorrow,Summit Productions,Sports,Japanese,Norway,False,2023-02-27 05:50:35,2024-07-30 08:30:46
+80995f6a-779a-434d-9e20-2207e2fdeb02,Around Health,Lighthouse Audio,Comedy,German,Uganda,True,2018-01-27 16:20:50,2019-06-15 14:24:53
+fa87fdd5-791a-4eaa-8bd7-7bfda81f6de8,Notes on Politics,Frontier Media,News,French,Kenya,True,2025-03-08 07:35:50,2025-10-19 04:30:31
+9cb185c3-81f8-41d3-8d0f-b85b3ebc5bfc,Understanding Stories,Bluebird Collective,Education,Swahili,India,True,2019-09-27 19:59:21,2023-12-11 03:38:09
+4dbf8312-cd8e-4ac4-86d9-e0eba041ff04,Around Media,Pulse Broadcasting,Arts,Italian,Belgium,True,2019-05-25 23:45:44,2019-07-17 12:56:52
+7980b86f-cba3-458b-a963-99076ad76921,Exploring Travel,Evergreen Studios,Comedy,Portuguese,Northern Ireland,True,2021-07-31 13:18:22,2023-08-30 15:51:51
+22e9e529-8d65-4ed8-b070-856edc22a946,Voices of Creativity,Evergreen Entertainment,Business,Swahili,France,True,2025-09-15 19:33:36,2025-11-28 20:32:20
+b2214e8b-2bfb-4101-9f6f-6b83f7a8f7e3,Exploring Science,Golden Publishing,Comedy,Hindi,Germany,True,2015-06-08 18:49:08,2016-03-15 09:46:49
+f5ab52b3-5b47-4e70-abf8-5ece163db8fa,Inside Politics,Northstar Network,Sports,Portuguese,,True,2022-07-01 12:24:05,2025-04-18 07:50:12
+66a51fed-513f-48a1-89fe-fc95ae02daa6,Stories From Culture,Lighthouse Works,Science,Italian,Sweden,True,2020-03-19 09:59:11,2024-07-13 13:18:29
+abfcb335-7468-413b-a39b-4c63ddf63592,Notes on Science,Pulse Media,True Crime,French,India,True,2017-04-30 13:21:07,2023-04-21 23:45:46
+d62f1b29-a13e-4e30-a325-31e022ec0d9f,Modern Creativity,Redwood Collective,News,Japanese,Kenya,True,2016-08-02 00:20:58,2024-01-09 20:06:57
+a3061f2c-c74a-4c4f-9b43-25b1bab1f765,Across Science,Silverline Publishing,Comedy,Italian,,True,2023-10-02 05:59:51,2023-11-25 12:43:59
+62d2bfcb-319b-4694-810e-43d8ebdacf3e,The History of Travel,Horizon Collective,Society & Culture,Hindi,Bangladesh,True,2024-01-18 19:47:35,2025-05-22 22:28:40
+ca5e50ad-66ba-45fe-8013-84d98b37bf54,Modern Travel,Vertex Works,Education,German,Netherlands,True,2023-10-25 11:00:48,2023-10-29 06:19:13
+000fb149-727b-421f-8031-7d68a281e111,The Technology,Atlas Productions,Business,Korean,Germany,True,2022-12-27 19:50:30,2025-08-03 05:33:20
+33433a9b-4308-4d8a-be74-d9f0ac01eb90,Inside Technology,Vertex Publishing,Sports,Swahili,Australia,True,2019-03-27 16:40:58,2025-05-06 18:48:30
+6ca51ba7-8b03-48a4-b0a4-e065f4f4472c,Voices of Technology,Golden Network,Comedy,French,England,True,2019-05-18 18:45:01,2024-02-17 02:09:15
+b4f3ac32-668e-4eff-bf92-4c1f9cc22a7e,Understanding Success,Studio Productions,Comedy,Italian,China,True,2023-08-21 10:06:16,2025-03-06 17:47:36
+ad6be77a-9a43-4601-9fba-d92ebaab31eb,The Science of Stories,Evergreen Works,Arts,German,South Korea,True,2023-02-27 02:32:33,2024-09-26 15:57:29
+e4e96dd9-ea4c-4707-8647-90ce0a99d1e6,The Adventure,Northstar Studios,,Portuguese,China,False,2017-09-20 04:41:30,2020-06-27 08:12:21
+e56a3a65-6245-408a-bcb1-dce55bdc82bf,Understanding The Unknown,Silverline Collective,True Crime,Hindi,Portugal,True,2020-05-02 08:50:23,2025-12-15 23:25:41
+51911f6a-8e82-4a6d-abe4-a9d5aee1c9b0,Modern Culture,Frontier Media,News,Italian,Bangladesh,True,2022-07-14 01:58:43,2024-01-07 12:17:27
+e026e2c8-955c-4cbc-bf9b-90decbe1c7b9,The World of Creativity,Evergreen Works,Health,English,Uganda,False,2022-01-03 10:29:23,2023-12-29 10:28:28
+37f484f4-42f6-4468-ad61-a881de37a54a,The Music,Northstar Works,Sports,Japanese,Japan,True,2024-11-22 21:57:40,2025-11-06 23:16:21
+16b192bc-d96a-4449-aadd-f6ae30a8c3b6,The Adventure,Studio Entertainment,Education,,Belgium,True,2017-12-06 10:58:46,2024-03-31 09:41:41
+fecf14c3-5905-404f-9fa5-92b5415ff33e,The Future of Leadership,Brightside Media,Business,German,Pakistan,True,2016-12-13 17:14:14,2024-04-21 06:41:24
+19913f2d-4115-4651-a495-ef59c9e0a0bd,Across Health,Silverline Productions,True Crime,Swahili,India,False,2018-05-22 19:27:46,2022-12-28 14:18:57
+bea4518a-9e41-4c5c-8ec0-c4332c89995b,Stories From Technology,Lighthouse Collective,Health,Italian,Germany,True,2016-05-15 12:40:12,2025-04-08 20:29:26
+78770657-e663-43a5-878d-ce66b7bfee04,The History of Adventure,Studio Productions,Science,Japanese,South Korea,True,2016-12-22 02:07:42,2018-02-05 00:55:34
+f7bf37d2-2a47-4e11-be85-5c9412416ad8,Across Health,Brightside Collective,Music,Hindi,Kenya,True,2017-12-03 20:19:38,2025-08-06 17:06:58
+de764be6-c437-4d30-a1b5-e968888f08bb,Around Tomorrow,Frontier Media,Health,Spanish,Argentina,True,2023-01-22 03:01:20,2025-10-18 19:38:12
+d97e54e1-99e4-4a98-b856-d8ae3a15f078,Voices of Stories,Vertex Entertainment,Education,Korean,India,True,2018-06-28 10:16:57,2020-09-06 14:28:49
+c2f80a7f-eb09-4523-b2f2-a2425cc04a9a,The Future of Media,Echo Works,Sports,English,Kenya,True,2023-05-19 01:26:37,2023-11-06 09:37:32
+d7cd3fd5-16a0-4636-9f79-7b737c213fc8,The World of The Unknown,Signal Media,True Crime,English,Republic of Ireland,True,2016-03-30 13:56:37,2017-03-25 12:47:03
+86e58d5a-7b78-4528-88d4-8f067ba60848,The Daily Creativity,Echo Works,Sports,Korean,India,True,2015-11-13 16:03:54,2019-03-08 11:22:24
+df9e9722-0857-46e3-b9ab-48db63d0febc,Inside Adventure,Summit Audio,News,Korean,Spain,True,2018-10-24 05:33:43,2023-10-11 09:22:02
+4deec2e2-415c-4693-9612-d4b27cfcf334,The History of Innovation,Open Door Network,Society & Culture,Korean,France,True,2018-09-24 05:58:17,2020-10-29 13:03:13
+9741c3dc-b0f9-4936-9154-3a5621f665b8,Exploring Business,Brightside Entertainment,News,English,Norway,True,2022-03-19 05:49:38,2023-05-30 16:43:18
+4765b0bd-6142-444f-bdd1-f581ec9d1929,The Daily Tomorrow,Horizon Entertainment,Society & Culture,English,Canada,True,2022-04-26 16:03:36,2025-11-16 01:46:18
+d9d161ff-978d-42c7-942d-113e964cd788,Stories From Business,Northstar Productions,Education,German,Chile,True,2023-07-27 03:23:46,2025-12-16 14:05:37
+cc443dce-9ee9-4482-9f21-623b0e0b93bc,Understanding Technology,Open Door Audio,Health,Italian,Japan,True,2019-08-05 08:09:18,2024-03-06 17:50:16
+691e041b-a0b1-4b1b-9d51-3beb7ecf3629,Exploring Science,Frontier Works,,Italian,Brazil,True,2019-01-01 22:25:41,2022-03-24 22:44:15
+81a2251a-2486-421f-8ae1-45a114d1cd5d,Modern Business,Echo Media,Music,Hindi,Belgium,True,2015-09-17 23:41:21,2018-12-11 18:41:52
+b9d01c80-1614-460f-86a0-4fd179130439,The World of Science,Studio Audio,Music,French,Scotland,False,2020-01-19 01:29:50,2025-11-03 00:41:05
+bea6d89a-47cf-4563-b650-2496fd75396d,Life Media,Atlas Network,Education,Italian,Nigeria,True,2019-04-03 21:55:56,2024-01-19 17:24:22
+1b81c6ad-9b03-42e6-b18d-853a408d8195,The Science of Innovation,Cedar Broadcasting,Sports,English,Belgium,True,2016-05-17 20:30:20,2025-08-25 07:15:42
+9d4a87f7-7c37-4b23-8243-0ead0ce8385b,Exploring Creativity,Echo Publishing,Science,Japanese,Republic of Ireland,True,2025-03-06 12:09:34,2025-11-15 18:11:47
+4d7ff968-2ede-4d3b-a62a-08f0b213e2a6,The World of The Unknown,Lighthouse Entertainment,Education,Korean,Northern Ireland,True,2022-03-20 06:50:33,2024-09-27 03:59:07
+1dee949c-19ff-4da7-a7a6-9034d15e49d7,The History of Innovation,Frontier Broadcasting,Arts,Portuguese,Scotland,True,2018-11-20 04:47:29,2023-05-15 15:46:46
+d6d4fdf7-d738-42c2-b18a-fdc8d43bc5b2,Around Society,Bluebird Entertainment,Society & Culture,Swahili,Nigeria,True,2021-08-10 05:18:24,2024-02-23 14:56:17
+3fdc32c6-7e7b-4400-9c12-83513dd03fcc,Modern Travel,Summit Audio,Education,Hindi,Australia,True,2023-07-17 09:31:34,2024-05-07 22:04:28
+1aee9d08-bbf8-4782-816f-1242d54fca04,The Science of The Unknown,Northstar Publishing,Society & Culture,Korean,Republic of Ireland,True,2024-12-27 23:25:07,2025-11-11 11:13:21
+4901cb8e-1a19-4cee-b16a-4a9f3ff0b06e,Stories From Travel,Bluebird Studios,True Crime,Swahili,Austria,True,2017-09-11 20:56:04,2018-08-31 14:06:06
+1d308f17-1630-4300-8a50-c741804a45c9,The World of Music,Studio Media,Music,Swahili,Sri Lanka,True,2017-07-15 05:20:35,2020-05-17 23:16:04
+0304d41d-f066-43bb-a780-dbf6302c6741,Voices of Ideas,Evergreen Collective,Music,Spanish,Republic of Ireland,True,2018-12-25 06:49:53,2023-01-27 03:57:34
+ec4031a5-d137-4a17-955e-8f05cfee5cad,Notes on Leadership,Summit Network,Comedy,Hindi,Pakistan,False,2023-03-30 06:01:16,2024-07-15 14:57:49
+14a7e24e-6722-4c68-9bc3-1cb04b7dfea3,Behind Society,Summit Works,Education,Korean,Japan,True,2015-05-18 21:59:37,2015-10-30 01:48:12
+fc2ce49d-3b2a-49e2-8b39-98160e321069,Behind Music,Horizon Productions,,English,Canada,True,2022-03-10 12:24:45,2022-06-23 17:22:14
+f77d62df-a488-46e0-9571-6d06ce1a6452,Understanding Leadership,Frontier Studios,News,Swahili,Switzerland,True,2025-12-31 09:08:31,2025-12-31 23:35:00
+60fdc4b9-3fac-4af3-a7ce-f76235690030,Behind Media,Cedar Works,Sports,Hindi,Norway,True,2020-10-12 22:45:13,2023-10-11 22:28:13
+0ad5d7e1-d33f-49fa-b84d-4710740c82c1,Voices of Media,Brightside Media,Business,Portuguese,Scotland,True,2021-11-08 12:24:47,2024-09-28 16:36:34
+6e92b10f-16ce-4dfc-a926-132f3db4cdb3,Life Leadership,Signal Collective,Comedy,Hindi,South Africa,True,2022-12-10 19:41:58,2025-02-22 00:18:52
+2d4351aa-ca61-4ced-a034-88b9ff0a7b9a,The Science of Travel,Vertex Network,,English,England,True,2017-05-18 22:46:30,2018-02-26 13:57:49
+dbd41069-50e0-4423-aa5f-b42464840b34,The Science of Travel,Frontier Entertainment,Society & Culture,Korean,United States,True,2021-02-02 18:57:45,2023-10-31 15:44:09
+94ed86ba-b318-4054-a7dc-500bf3778ae4,Inside Culture,Atlas Media,Sports,Portuguese,South Korea,True,2017-10-28 00:51:27,2024-09-10 03:17:11
+e5bd57e0-da87-4b51-b769-e48754302aa1,Conversations Business,Evergreen Entertainment,Society & Culture,Japanese,Portugal,True,2020-04-19 01:47:25,2020-07-10 20:14:37
+aa37a56c-206e-4693-94f5-18875eaf069d,Life Music,Signal Publishing,Education,Swahili,Kenya,True,2018-08-14 08:14:13,2020-12-05 05:47:20
+695807fe-5f2e-4508-ab8e-5d70534f7f51,The World of Technology,Redwood Entertainment,Society & Culture,Swahili,Kenya,True,2020-04-30 11:15:48,2022-08-09 16:08:58
+db5ac3d0-ac38-4596-b565-e2e06ea37276,Across Technology,Golden Entertainment,News,French,Colombia,True,2020-10-07 14:37:42,2025-08-23 20:21:34
+f478ad9e-8640-47ce-a54d-70c64b0c2b71,The Science of Health,Cedar Works,Arts,Korean,Sweden,False,2020-06-23 10:27:08,2020-10-16 18:52:07
+556d3bc2-e2e9-4abf-b407-24be872dac03,Voices of Media,Signal Broadcasting,Health,Japanese,Portugal,True,2015-02-24 15:42:27,2019-11-12 09:08:53
+eb429d57-0336-4e1f-a20c-6ceb75c41ab5,The Adventure,Open Door Media,Sports,Korean,France,True,2020-03-31 01:38:19,2021-12-10 23:16:26
+cc1c308e-1830-46ad-aef0-4f276f970243,Modern Stories,Summit Audio,True Crime,English,Pakistan,True,2016-08-14 20:15:27,2017-12-27 06:30:27
+3af11b58-ff32-42ec-a88c-485c81461fe0,Understanding History,Independent Media,True Crime,German,India,True,2017-07-19 04:06:21,2024-11-30 22:46:12

@@ -1,0 +1,1 @@
+\copy silver.exchange_rates (rate_date, currency, exchange_rate_to_usd) FROM 'data/source/raw/exchange_rates.csv' WITH (FORMAT CSV, HEADER TRUE, DELIMITER ',', NULL '');
